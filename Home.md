@@ -168,7 +168,7 @@ JOIN T_RESERVATION r
 ON r.employee_id = empl.employee_id)
 /
 
-https://l.facebook.com/l.php?u=https%3A%2F%2Fcdn.fbsbx.com%2Fv%2Ft59.2708-21%2F15334849_1309559179127686_8106390870120464384_n.rar%2FOLVoyage.rar%3Foh%3D116cdec926e6ca9eff695e44b1dbfe3e%26oe%3D5851233B%26dl%3D1&h=5AQHeZ0Hu
+https://drive.google.com/file/d/0B4XmSU9YdpmPQTljNWN2T2NoVkk/view?usp=sharing
 
 
 
